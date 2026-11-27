@@ -1,0 +1,6 @@
+{
+  "name": "TellCue — How to Tell Engaging Stories: Hooks, Twists & Callbacks",
+  "description": "100% client-side storytelling trainer, attention-curve visualizer, and script rehearsal studio with hooks, twists, callbacks, pacing, and 10-language support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
